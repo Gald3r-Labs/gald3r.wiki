@@ -94,4 +94,4 @@ trailers). gald3r commits freely but never pushes without your confirmation.
 > each index page links to the canonical source file on GitHub.
 
 ---
-_Last updated: 2026-05-30 (gald3r v1.7.0)_
+_Last updated: 2026-06-20 (gald3r v2.1.0)_

@@ -51,8 +51,12 @@ project and running your first commands.
 - **[Rules](Rules)** - always-on conventions and enforcement gates
 - **[Hooks](Hooks)** - lifecycle automation scripts
 
+- **[Platform Support](Platform-Support)** - CRASH capability matrix across all supported platforms
+- **[Changelog](Changelog)** - release history
+- **[FAQ](FAQ)** - common questions
+
 > This wiki is the **user-facing** guide ("how to use gald3r"). For framework internals and
-> contributor docs, see the source repository at https://github.com/wrm3/gald3r.
+> contributor docs, see the source repository at https://github.com/Gald3r-Labs/gald3r.
 
 ---
-_Last updated: 2026-05-30 (gald3r v1.7.0)_
+_Last updated: 2026-06-20 (gald3r v2.1.0)_
