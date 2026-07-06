@@ -1,6 +1,7 @@
 # gald3r Agents
 
 Specialized agent personas that own a slice of the workflow. Invoke with `@g-agnt-*`.
+Activation triggers, responsibilities, and constraints for each agent live on the **[Agents-Detail](Agents-Detail)** page.
 
 Total agents: **13**
 
@@ -18,7 +19,7 @@ Total agents: **13**
 | `@g-agnt-test` | Test plan manager for gald3r projects — creates and maintains fast (L1), comprehensive (L2), and regression (L3) test plans. Activates on code review, verification gates, pre-release checks, and @g-te | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/agents/g-agnt-test.md) |
 | `@g-agnt-verifier` | Use when verifying completed tasks, reviewing evidence of completion, or cross-checking another agent's implementation. NEVER verify tasks you implemented yourself. Activate when a task shows [🔍] awai | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/agents/g-agnt-verifier.md) |
 | `@g-agnt-workspace-manager` | Use when initializing Workspace-Control, validating workspace manifests, adding/removing workspace members, reviewing member repo boundaries, or running g-wrkspc lifecycle operations. Keeps member rep | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/agents/g-agnt-workspace-manager.md) |
-| `@g-agnt-wpac-coordinator` | > | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/agents/g-agnt-wpac-coordinator.md) |
+| `@g-agnt-wpac-coordinator` | You orchestrate all cross-project coordination for this gald3r project. You are the single entry point for any operation that involves other projects in the top | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/agents/g-agnt-wpac-coordinator.md) |
 
 ---
-_Last updated: 2026-06-20 (gald3r v2.1.0)_
+_Last updated: 2026-07-06 (gald3r v2.4.0)_

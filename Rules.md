@@ -1,6 +1,7 @@
 # gald3r Rules
 
 Always-on guidance loaded every session — enforcement gates, conventions, and discipline.
+Per-rule fire/require/exempt notes live on the **[Rules-Reference](Rules-Reference)** page.
 
 Total rules: **12**
 
@@ -20,4 +21,4 @@ Total rules: **12**
 | `gald3r_personality` | Norse Pantheon Startup Team Personality System (MANDATORY) | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/rules/gald3r_personality.md) |
 
 ---
-_Last updated: 2026-06-20 (gald3r v2.1.0)_
+_Last updated: 2026-07-06 (gald3r v2.4.0)_

@@ -2,8 +2,9 @@
 
 All gald3r commands are invoked with the `@g-` prefix (Cursor) or `/g-` prefix (Claude Code).
 This page indexes every command shipped in `project_template/.claude/commands/`.
+Full usage, arguments, and syntax for each command live on the **[Commands-Detail](Commands-Detail)** page.
 
-Total commands: **179**
+Total commands: **182**
 
 ## Task Management
 
@@ -50,6 +51,8 @@ Total commands: **179**
 | `@g-idea-capture` | Capture an idea to IDEA_BOARD.md. Activates g-ideas → CAPTURE operation. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-idea-capture.md) |
 | `@g-idea-farm` | Scan codebase for improvement ideas. Activates g-ideas → FARM operation. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-idea-farm.md) |
 | `@g-idea-review` | Review IDEA_BOARD. Activates g-ideas → REVIEW operation. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-idea-review.md) |
+| `@g-install-agent` | Install the Gald3r Agent CLI from the latest public GitHub Release: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-install-agent.md) |
+| `@g-install-throne` | Install the Gald3r Throne desktop app from the latest public GitHub Release: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-install-throne.md) |
 | `@g-medic` | Before medic mode detection, determine whether this project is a WPAC participant. WPAC is configured only when .gald3r/linking/link_topology.md declares at lea | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-medic.md) |
 | `@g-medkit` | This alias delegates to @g-medic automatically. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-medkit.md) |
 | `@g-migrate` | Migrate skill/API interface callers: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-migrate.md) |
@@ -72,6 +75,7 @@ Total commands: **179**
 | Name | Description | Source |
 |------|-------------|--------|
 | `@g-agent-hire` | Adds a new gald3r agent through a four-phase research-gated workflow so | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-agent-hire.md) |
+| `@g-go-status` | Show whether an active g-go-go run is ALIVE, IDLE-WAIT, or STALLED: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-go-status.md) |
 | `@g-go-xreview` | Cross-vendor verification review (A7 / T495): $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-go-xreview.md) |
 | `@g-marketing-audit` | Run a full marketing audit of the current project. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-marketing-audit.md) |
 | `@g-marketing-content` | Generate content that compounds over time — blog posts, tutorials, comparisons. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-marketing-content.md) |
@@ -114,7 +118,7 @@ Total commands: **179**
 | `@g-compliance-scan` | Activate the g-skl-compliance skill and run a SCAN operation: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-compliance-scan.md) |
 | `@g-crr` | Clean-room rewrite pipeline — harvest a repo, write all findings to IDEA_BOARD, create tasks for top candidates, and produce a gald3r-native implementation spec. Calls separate agents per phase. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-crr.md) |
 | `@g-git-commit` | Create a git commit: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-git-commit.md) |
-| `@g-git-push` | Run .claude/skills/g-skl-git-commit/scripts/gald3r_push_gate.ps1 before git push to distinguish routine pushes from release pushes. Complements @g-git-sanity / | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-git-push.md) |
+| `@g-git-push` | Run gald3r push-gate before git push to distinguish routine pushes from release pushes. Complements @g-git-sanity / g-hk-pre-commit.py and shared .claude/skills | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-git-push.md) |
 | `@g-git-sanity` | Run a quick sanity check on staged changes before committing. Covers secrets detection, large files, gald3r sync drift, and Workspace-Control repo boundaries. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-git-sanity.md) |
 
 ## Platform Integration
@@ -134,7 +138,7 @@ Total commands: **179**
 | `@g-platform-check` | Check platform capability gaps vs. the Cursor reference: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-platform-check.md) |
 | `@g-platform-scan-docs` | Scan a platform's official docs for breaking changes: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-platform-scan-docs.md) |
 | `@g-platform-status` | Show the cross-platform capability status index: $ARGUMENTS | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-platform-status.md) |
-| `@g-plugin-update` | Check the plugin registry for newer versions of installed plugins and apply updates | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-plugin-update.md) |
+| `@g-plugin-update` | Re-apply / move an installed plugin to a newer (or forced) version from a local source | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-plugin-update.md) |
 | `@g-skill-pack-add` | Install all skills from a pack, or a single named skill from a pack. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-skill-pack-add.md) |
 | `@g-skill-pack-del` | Remove all skills from a pack, or a single named skill, from all active IDE folders. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-skill-pack-del.md) |
 | `@g-skill-pack-list` | Show all available skill packs from .gald3r_sys/skill_packs/ along with which packs | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-skill-pack-list.md) |
@@ -245,4 +249,4 @@ Total commands: **179**
 | `@g-workflow` | Score complexity and expand tasks or plan sprints. Activates g-tasks → EXPAND or SPRINT PLAN. | [src](https://github.com/Gald3r-Labs/gald3r/blob/main/project_template/.claude/commands/g-workflow.md) |
 
 ---
-_Last updated: 2026-06-20 (gald3r v2.1.0)_
+_Last updated: 2026-07-06 (gald3r v2.4.0)_
