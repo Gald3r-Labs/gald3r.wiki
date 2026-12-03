@@ -1,18 +1,6 @@
-### gald3r Wiki
+**Gald3r documentation**
 
-- [Home](Home)
-- [Quickstart](Quickstart)
-- [Commands](Commands)
-- [Commands (full reference)](Commands-Detail)
-- [Skills](Skills)
-- [Skills (full reference)](Skills-Detail)
-- [Agents](Agents)
-- [Agents (full reference)](Agents-Detail)
-- [Rules](Rules)
-- [Rules (reference)](Rules-Reference)
-- [Hooks (reference)](Hooks-Reference)
-- [Platform Support](Platform-Support)
-- [Changelog](Changelog)
-- [FAQ](FAQ)
-
-_v2.4.0_
+- [V6 manual](https://gald3r.ai/6/)
+- [All editor commands](https://gald3r.ai/6/reference/crash/commands/)
+- [Platform support](https://gald3r.ai/platforms)
+- [Historical wiki](https://gald3r.ai/docs/archive/wiki/home)
